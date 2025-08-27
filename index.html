@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🥘 Taste the Surprise!</title>
+    <style>
+body {
+  font-family: 'Trebuchet MS', sans-serif;
+  background: #fff8f5;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  margin: 0;
+}
+
+
+button {
+  padding: 14px 30px;
+  font-size: 20px;
+  font-weight: bold;
+  color: #fff;
+  background: linear-gradient(135deg, #ff7e5f, #ff3d3d); 
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  box-shadow: 0 6px 18px rgba(255, 61, 61, 0.4);
+  transition: transform 0.2s ease, background 0.3s ease;
+}
+
+
+button:hover {
+  transform: translateY(-3px);
+  background: linear-gradient(135deg, #ff6f61, #ff2a2a);
+}
+
+.meal-title {
+  font-size: 52px;
+  font-weight: 900;
+  text-align: center;
+  font-family: 'Trebuchet MS', sans-serif;
+  background: linear-gradient(90deg, #ff9a3d, #ff3d3d, #ff6f61);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  color: transparent;
+  text-shadow: 3px 3px 12px rgba(255, 61, 61, 0.25);
+  margin-bottom: 25px;
+  letter-spacing: 2px;
+  animation: shine 4s linear infinite;
+}
+
+@keyframes shine {
+  0% {
+    background-position: 0% 50%;
+  }
+  100% {
+    background-position: 200% 50%;
+  }
+}
+
+    #results {
+      font-size: 20px;
+      font-weight: bold;
+      text-align: center;
+      color: #ff3d3d;
+    }
+    </style>
+</head>
+<body>
+    
+
+  <h1 class="meal-title">🍔 Discover Your Next Meal 🍕</h1>
+  <button onclick="Meal()">Click Me To See Food</button>
+  <div id="result"></div>
+
+
+
+
+<script src="app.js"></script>
+</body>
+</html>
